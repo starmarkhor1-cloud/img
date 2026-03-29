@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Compressor</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🖼️ Image Compressor</h1>
+        <p>Upload images, choose target size (KB), compress & download!</p>
+        
+        <div id="upload-zone" class="upload-zone">
+            <div class="upload-icon">📁</div>
+            <p>Drag & drop images here or <label for="file-input" class="file-label">click to browse</label></p>
+            <input type="file" id="file-input" accept="image/*" multiple hidden>
+        </div>
+        
+        <div id="progress-container" class="progress-container" style="display: none;">
+            <div class="progress-bar">
+                <div id="progress-fill" class="progress-fill"></div>
+            </div>
+            <span id="progress-text">0%</span>
+        </div>
+        
+        <div id="images-container" class="images-container"></div>
+        
+        <div class="controls">
+            <button id="compress-all" disabled>Compress All</button>
+            <button id="download-all" disabled>Download All (ZIP)</button>
+            <button id="clear-all">Clear All</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
